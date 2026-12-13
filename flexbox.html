@@ -1,0 +1,260 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Activity</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+            background: #fce7f3;
+            color: #aa90d0;
+            display: flex;
+            justify-content: center;
+        }
+
+        .quiz {
+            width: 100%;
+            max-width: 650px;
+            padding: 25px;
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 5px 15px #d8b4fe;
+        }
+
+        header {
+            margin: -25px -25px 20px;
+            padding: 20px;
+            color: white;
+            background: linear-gradient(120deg, #ebbad2, #cabde8);
+            border-radius: 16px 16px 0 0;
+        }
+
+        header h1 {
+            margin-top: 0;
+        }
+
+        input[type="text"] {
+            width: 100%;
+            max-width: 250px;
+            padding: 10px;
+            border: none;
+            border-radius: 8px;
+        }
+
+        .question {
+            margin: 15px 0;
+            padding: 18px;
+            background: #faf5ff;
+            border-radius: 12px;
+        }
+
+        .answers {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .answer {
+            flex: 1 1 40%;
+            padding: 12px;
+            background: white;
+            border: 1px solid #e9d5ff;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+
+        input[type="radio"] {
+            accent-color: #a855f7;
+        }
+
+        .buttons {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: 20px 0;
+        }
+
+        button {
+            padding: 11px 16px;
+            border: none;
+            border-radius: 9px;
+            color: white;
+            background: #8b5cf6;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #e087b3;
+        }
+
+        .score {
+            padding: 15px;
+            text-align: center;
+            font-weight: bold;
+            background: #fce7f3;
+            border-radius: 10px;
+        }
+
+        @media (max-width: 480px) {
+            .answer {
+                flex-basis: 100%;
+            }
+
+            .buttons {
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="quiz">
+
+        <header>
+            <h1>Flexbox Activity</h1>
+            <p>Short Quiz about Free Elective!</p>
+
+            <label for="student">Student's Name:</label><br>
+            <input
+                type="text"
+                id="student"
+                placeholder="Enter your name"
+            >
+        </header>
+
+        <section class="question">
+            <h3>1. What are titles or subtitles that you want to display on a webpage?</h3>
+
+            <div class="answers">
+                <label class="answer">
+                    <input type="radio" name="answer1"> A. &lt;p&gt; tags
+                </label>
+
+                <label class="answer">
+                    <input type="radio" name="answer1"> B. Heading tags
+                </label>
+
+                <label class="answer">
+                    <input type="radio" name="answer1"> C. &lt;a&gt; tags
+                </label>
+
+                <label class="answer">
+                    <input type="radio" name="answer1"> D. &lt;img&gt; tags
+                </label>
+            </div>
+        </section>
+
+        <section class="question">
+            <h3>2. What does CSS stand for?</h3>
+
+            <div class="answers">
+                <label class="answer">
+                    <input type="radio" name="answer2"> A. Computer Style Sheets
+                </label>
+
+                <label class="answer">
+                    <input type="radio" name="answer2"> B. Creative Style System
+                </label>
+
+                <label class="answer">
+                    <input type="radio" name="answer2"> C. Cascading Style Sheets
+                </label>
+
+                <label class="answer">
+                    <input type="radio" name="answer2"> D. Colorful Style Sheets
+                </label>
+            </div>
+        </section>
+
+        <section class="question">
+            <h3>3. What HTML element is typically used to collect user input?</h3>
+
+            <div class="answers">
+                <label class="answer">
+                    <input type="radio" name="answer3"> A. &lt;input&gt;
+                </label>
+
+                <label class="answer">
+                    <input type="radio" name="answer3"> B. &lt;canvas&gt;
+                </label>
+
+                <label class="answer">
+                    <input type="radio" name="answer3"> C. &lt;br&gt;
+                </label>
+
+                <label class="answer">
+                    <input type="radio" name="answer3"> D. &lt;h1&gt;
+                </label>
+            </div>
+        </section>
+
+        <section class="question">
+            <h3>4. What is the standard element used as a generic container for other HTML elements?</h3>
+
+            <div class="answers">
+                <label class="answer">
+                    <input type="radio" name="answer4"> A. &lt;div&gt;
+                </label>
+
+                <label class="answer">
+                    <input type="radio" name="answer4"> B. &lt;title&gt;
+                </label>
+
+                <label class="answer">
+                    <input type="radio" name="answer4"> C. &lt;h1&gt;
+                </label>
+
+                <label class="answer">
+                    <input type="radio" name="answer4"> D. &lt;input&gt;
+                </label>
+            </div>
+        </section>
+
+        <section class="question">
+            <h3>5. What attribute is used to add inline styles to an element, such as color, font, size, and more?</h3>
+
+            <div class="answers">
+                <label class="answer">
+                    <input type="radio" name="answer5"> A. class
+                </label>
+
+                <label class="answer">
+                    <input type="radio" name="answer5"> B. style
+                </label>
+
+                <label class="answer">
+                    <input type="radio" name="answer5"> C. id
+                </label>
+
+                <label class="answer">
+                    <input type="radio" name="answer5"> D. element
+                </label>
+            </div>
+        </section>
+
+        <div class="buttons">
+            <button type="button">← Previous</button>
+            <button type="button">Next →</button>
+            <button type="button">Submit Quiz ✓</button>
+        </div>
+
+        <div class="score">
+            Your Score: -- / 5
+        </div>
+
+    </main>
+
+</body>
+</html>
